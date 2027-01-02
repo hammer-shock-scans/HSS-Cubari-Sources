@@ -4,5 +4,42 @@
   "artist": "Yoshi Izu",
   "author": "Yoshi Izu",
   "cover": "https://st.cdjapan.co.jp/pictures/l/15/04/NEOBK-3124688.jpg",
-  "chapters": {}
+  "chapters": {
+    "001": {
+      "title": "001",
+      "volume": "01",
+      "last_updated": "1798880400",
+      "groups": {
+        "Hammer Shock Scans": [
+          "https://files.catbox.moe/ry7z07.webp",
+          "https://files.catbox.moe/upij51.webp",
+          "https://files.catbox.moe/58h8g7.webp",
+          "https://files.catbox.moe/3ilms7.webp",
+          "https://files.catbox.moe/oap98q.webp",
+          "https://files.catbox.moe/dbw0tz.webp",
+          "https://files.catbox.moe/8s5hgr.webp",
+          "https://files.catbox.moe/1rq01i.webp",
+          "https://files.catbox.moe/3qk7x1.webp",
+          "https://files.catbox.moe/zdh65v.webp",
+          "https://files.catbox.moe/wtt7cm.webp",
+          "https://files.catbox.moe/20pzzc.webp",
+          "https://files.catbox.moe/smw5to.webp",
+          "https://files.catbox.moe/m9q2cl.webp",
+          "https://files.catbox.moe/zp5dw9.webp",
+          "https://files.catbox.moe/pdmxsu.webp",
+          "https://files.catbox.moe/awto0e.webp",
+          "https://files.catbox.moe/rkixpa.webp",
+          "https://files.catbox.moe/h3vys1.webp",
+          "https://files.catbox.moe/hv7bzb.webp",
+          "https://files.catbox.moe/svi1fu.webp",
+          "https://files.catbox.moe/k4sxv9.webp",
+          "https://files.catbox.moe/zqfdpg.webp",
+          "https://files.catbox.moe/92fjv5.webp",
+          "https://files.catbox.moe/fg4yfc.webp",
+          "https://files.catbox.moe/fyteuy.webp",
+          "https://files.catbox.moe/9d08oj.webp"
+        ]
+      }
+    }
+  }
 }
